@@ -25,42 +25,6 @@ It evaluates multiple code submissions against test cases, enforces execution ti
 3. Similarity is computed using the Jaccard similarity metric
 4. Submissions exceeding a similarity threshold (default 85%) are flagged
 
-## Project Structure
-.
-├── src/
-│   └── main.cpp
-├── submissions/
-│   ├── sub1/
-│   │   └── solution.cpp
-│   ├── sub2/
-│   │   └── solution.cpp
-│   └── sub3/
-│       └── solution.cpp
-├── problems/
-│   └── sample/
-│       ├── test1_input.txt
-│       ├── test1_expected.txt
-│       ├── test2_input.txt
-│       ├── test2_expected.txt
-│       └── test3_input.txt
-│       └── test3_expected.txt
-└── README.md
-
-## Possible Extensions
-
-- Comment and string literal stripping to improve plagiarism detection accuracy
-- Partial scoring support for test cases
-- Memory usage limit enforcement
-- Linux compatibility for cross-platform execution
-- Web-based interface for submission and result visualization
-## Possible Extensions
-
-- Comment and string literal stripping to improve plagiarism detection accuracy
-- Partial scoring support for test cases
-- Memory usage limit enforcement
-- Linux compatibility for cross-platform execution
-- Web-based interface for submission and result visualization
-
 ## Possible Extensions
 - Comment and string literal stripping to improve plagiarism detection accuracy
 - Partial scoring support for test cases
