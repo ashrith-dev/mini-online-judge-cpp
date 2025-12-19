@@ -28,25 +28,48 @@ It evaluates multiple code submissions against test cases, enforces execution ti
 ## Project Structure
 .
 ├── src/
-│ └── main.cpp
+│   └── main.cpp
 ├── submissions/
-│ ├── sub1/
-│ ├── sub2/
-│ └── sub3/
+│   ├── sub1/
+│   │   └── solution.cpp
+│   ├── sub2/
+│   │   └── solution.cpp
+│   └── sub3/
+│       └── solution.cpp
 ├── problems/
-│ └── sample/
-│ ├── test_input.txt
-│ └── test_expected.txt
+│   └── sample/
+│       ├── test1_input.txt
+│       ├── test1_expected.txt
+│       ├── test2_input.txt
+│       ├── test2_expected.txt
+│       └── test3_input.txt
+│       └── test3_expected.txt
 └── README.md
+
+## Possible Extensions
+
+- Comment and string literal stripping to improve plagiarism detection accuracy
+- Partial scoring support for test cases
+- Memory usage limit enforcement
+- Linux compatibility for cross-platform execution
+- Web-based interface for submission and result visualization
+## Possible Extensions
+
+- Comment and string literal stripping to improve plagiarism detection accuracy
+- Partial scoring support for test cases
+- Memory usage limit enforcement
+- Linux compatibility for cross-platform execution
+- Web-based interface for submission and result visualization
+
+## Possible Extensions
+- Comment and string literal stripping to improve plagiarism detection accuracy
+- Partial scoring support for test cases
+- Memory usage limit enforcement
+- Linux compatibility for cross-platform execution
+- Web-based interface for submission and result visualization
 
 ## How to Run
 ```bash
 g++ src/main.cpp -o judge
 judge
 
-## Possible Extensions
-Comment and string literal stripping to improve plagiarism detection accuracy
-Partial scoring support for test cases
-Memory usage limit enforcement
-Linux compatibility for cross-platform execution
-Web-based interface for submission and result visualization
