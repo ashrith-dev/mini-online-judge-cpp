@@ -1,0 +1,9 @@
+# Compiled binaries
+*.exe
+
+# Generated files
+subs.txt
+
+# OS junk
+.DS_Store
+Thumbs.db
